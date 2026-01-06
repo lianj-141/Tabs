@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simple tabs functionality with four tabs - practice project for HTML, CSS, and JavaScript">
+    <title>Simple Tabs Functionality</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tabs-wrapper">
+            <!-- Tab Buttons -->
+            <div class="tabs">
+                <button class="tab-button active" data-tab="first">First Tab</button>
+                <button class="tab-button" data-tab="second">Second Tab</button>
+                <button class="tab-button" data-tab="third">Third Tab</button>
+                <button class="tab-button" data-tab="fourth">Fourth Tab</button>
+            </div>
+
+            <!-- Tab Description -->
+            <div class="tab-description">
+                <p>Clicking each tab should hide the content of the other tab and show the content of clicked tab. By default, enable the first tab.</p>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="tab-content-wrapper">
+                <div id="first" class="tab-content active">
+                    <p>First Tab content to be displayed here.</p>
+                </div>
+                <div id="second" class="tab-content">
+                    <p>Second Tab content to be displayed here.</p>
+                </div>
+                <div id="third" class="tab-content">
+                    <p>Third Tab content to be displayed here.</p>
+                </div>
+                <div id="fourth" class="tab-content">
+                    <p>Fourth Tab content to be displayed here.</p>
+                </div>
+            </div>
+
+            <!-- Additional Content -->
+            <div class="additional-info">
+                <p>Add some dummy content or just add a simple text showing the tab</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
